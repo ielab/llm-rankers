@@ -8,4 +8,4 @@ pattern = '<think>.*?</think>\s*<answer>(.*?)</answer>'
 
 doc_separator = "\n"
 
-doc_prefix = "[{num}]: "
+doc_prefix = "[{num}] "
